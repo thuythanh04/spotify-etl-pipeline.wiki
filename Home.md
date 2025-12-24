@@ -1,3 +1,4 @@
+```mermaid
 graph TD
     %% Define Styles
     classDef storage fill:#e1f5fe,stroke:#01579b,stroke-width:2px;
@@ -46,3 +47,4 @@ graph TD
     DDS --> OLAP
     DDS --> BI_Apps
     OLAP --> BI_Apps
+```
